@@ -1,0 +1,11 @@
+{
+    "id": "local-model-provider",
+    "name": "本地模型接入（Ollama / llama.cpp / LM Studio）",
+    "version": "1.0.0",
+    "author": "CandySweet",
+    "description": "注册三个指向本机 OpenAI 兼容服务的虚拟模型账号：把「辅助任务模型」（预测下一句 / 自动标题 / 上下文摘要）指到本地小模型，零费用、不出机、不受网关限流。插件不含模型文件——模型由 Ollama / llama.cpp / LM Studio 自己管理，插件只负责把账号与模型名接进来。",
+    "license": "MIT",
+    "entry": "main.js",
+    "keywords": ["AI", "本地模型", "Ollama", "llama.cpp", "LM Studio", "离线"],
+    "minAppVersion": "1.0.0"
+}
